@@ -1,4 +1,4 @@
-# svt-layout
+# sv-markdown
 
 ## 프로젝트 생성 절차
 
@@ -16,7 +16,7 @@
 동일한 설정으로 재생성하는 명령어:
 
 ```sh
-npx sv@1.10.0 create --template minimal --types ts --add prettier eslint tailwindcss="plugins:none" --install npm sv-layout
+npx sv@1.10.0 create --template minimal --types ts --add prettier eslint tailwindcss="plugins:none" --install npm sv-markdown
 ```
 
 Node 26.15.0
