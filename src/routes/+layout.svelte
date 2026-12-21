@@ -15,7 +15,7 @@
 	class="flex min-h-dvh flex-col bg-gradient-to-b from-slate-50 via-white to-slate-50/80 text-slate-900 antialiased selection:bg-indigo-100 selection:text-indigo-900"
 >
 	<Header />
-	<main class="flex-1">
+	<main class="flex flex-1 flex-col">
 		{@render children()}
 	</main>
 </div>

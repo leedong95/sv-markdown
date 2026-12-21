@@ -15,7 +15,7 @@
 </script>
 
 <header
-	class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/80 backdrop-blur-md supports-[backdrop-filter]:bg-white/75"
+	class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/80 backdrop-blur-md supports-[backdrop-filter]:bg-white/75 print:hidden"
 >
 	<div class="mx-auto flex h-15 max-w-6xl items-center justify-between px-4 sm:px-6">
 		<div class="flex items-center gap-8">
@@ -48,15 +48,9 @@
 			</nav>
 		</div>
 
-		<div class="hidden items-center gap-2 md:flex">
+		<div class="hidden items-center md:flex">
 			<a
 				href="/login"
-				class="rounded-lg px-3.5 py-1.5 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-100/80 hover:text-slate-900"
-			>
-				로그인
-			</a>
-			<a
-				href="/signup"
 				class="rounded-lg bg-slate-900 px-4 py-1.5 text-sm font-medium text-white shadow-xs transition-all hover:bg-indigo-600"
 			>
 				시작하기
@@ -95,18 +89,11 @@
 					</a>
 				{/each}
 			</nav>
-			<div class="mt-3 flex items-center gap-2 border-t border-slate-100 pt-3">
+			<div class="mt-3 border-t border-slate-100 pt-3">
 				<a
 					href="/login"
 					onclick={() => (mobileMenuOpen = false)}
-					class="flex-1 rounded-lg border border-slate-200 px-3 py-2 text-center text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50"
-				>
-					로그인
-				</a>
-				<a
-					href="/signup"
-					onclick={() => (mobileMenuOpen = false)}
-					class="flex-1 rounded-lg bg-slate-900 px-3 py-2 text-center text-sm font-medium text-white transition-colors hover:bg-indigo-600"
+					class="block w-full rounded-lg bg-slate-900 px-3 py-2 text-center text-sm font-medium text-white transition-colors hover:bg-indigo-600"
 				>
 					시작하기
 				</a>
